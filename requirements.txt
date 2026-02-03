@@ -3,3 +3,4 @@ pandas
 joblib
 xgboost
 category_encoders
+plotly
